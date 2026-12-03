@@ -1,0 +1,14 @@
+/home/dani/RiderProjects/NumberGuessingGame/NumberGuessingGame/bin/Debug/net8.0/NumberGuessingGame
+/home/dani/RiderProjects/NumberGuessingGame/NumberGuessingGame/bin/Debug/net8.0/NumberGuessingGame.deps.json
+/home/dani/RiderProjects/NumberGuessingGame/NumberGuessingGame/bin/Debug/net8.0/NumberGuessingGame.runtimeconfig.json
+/home/dani/RiderProjects/NumberGuessingGame/NumberGuessingGame/bin/Debug/net8.0/NumberGuessingGame.dll
+/home/dani/RiderProjects/NumberGuessingGame/NumberGuessingGame/bin/Debug/net8.0/NumberGuessingGame.pdb
+/home/dani/RiderProjects/NumberGuessingGame/NumberGuessingGame/obj/Debug/net8.0/NumberGuessingGame.GeneratedMSBuildEditorConfig.editorconfig
+/home/dani/RiderProjects/NumberGuessingGame/NumberGuessingGame/obj/Debug/net8.0/NumberGuessingGame.AssemblyInfoInputs.cache
+/home/dani/RiderProjects/NumberGuessingGame/NumberGuessingGame/obj/Debug/net8.0/NumberGuessingGame.AssemblyInfo.cs
+/home/dani/RiderProjects/NumberGuessingGame/NumberGuessingGame/obj/Debug/net8.0/NumberGuessingGame.csproj.CoreCompileInputs.cache
+/home/dani/RiderProjects/NumberGuessingGame/NumberGuessingGame/obj/Debug/net8.0/NumberGuessingGame.dll
+/home/dani/RiderProjects/NumberGuessingGame/NumberGuessingGame/obj/Debug/net8.0/refint/NumberGuessingGame.dll
+/home/dani/RiderProjects/NumberGuessingGame/NumberGuessingGame/obj/Debug/net8.0/NumberGuessingGame.pdb
+/home/dani/RiderProjects/NumberGuessingGame/NumberGuessingGame/obj/Debug/net8.0/NumberGuessingGame.genruntimeconfig.cache
+/home/dani/RiderProjects/NumberGuessingGame/NumberGuessingGame/obj/Debug/net8.0/ref/NumberGuessingGame.dll
